@@ -114,6 +114,9 @@ And if that isn't enough, because this new system give you the ability to jostle
     55
 
 Note that the output above was from 
-'System.out.println("contos: " + models_count + " / name: " + zipentry.getName());'
+
+    System.out.println("contos: " + models_count + " / name: " + zipentry.getName());
+
 not getModel(). getModel() outputs like this:
-'found model 0 matching string "2000tornados"
+
+    found model 0 matching string "2000tornados"
