@@ -84,7 +84,7 @@ So, what? If I wrote this well enough, I've convinced you that the current model
 		System.gc();
 	}
 
-If you look closely, and know what you're looking for, you'll see the inner for loops are quite easy to understand. Most of what's going on is clear and straightforward. That's _ almost always_ a good thing in programming.
+If you look closely, and know what you're looking for, you'll see the inner for loops are quite easy to understand. Most of what's going on is clear and straightforward. That's _almost always_ a good thing in programming.
 You might have noticed there's no String array, that's because they have been moved to outside the method. They come in handy later on.
 
     final String car_models[] = { "2000tornados", "formula7", "canyenaro", "lescrab", "nimi", "maxrevenge", "leadoxide",
@@ -112,3 +112,8 @@ And if that isn't enough, because this new system give you the ability to jostle
     ...
     contos: 54 / name: soffroad.rad
     55
+
+Note that the output above was from 
+'System.out.println("contos: " + models_count + " / name: " + zipentry.getName());'
+not getModel(). getModel() outputs like this:
+'found model 0 matching string "2000tornados"
