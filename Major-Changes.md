@@ -83,3 +83,17 @@ So, what? If I wrote this well enough, I've convinced you that the current model
 		}
 		System.gc();
 	}
+
+If you look closely, and know what you're looking for, you'll see the inner for loops are quite easy to understand. Most of what's going on is clear and straightforward. That's _ almost always_ a good thing in programming.
+You might have noticed there's no String array, that's because they have been moved to outside the method. They come in handy later on.
+
+    final String car_models[] = { "2000tornados", "formula7", "canyenaro", "lescrab", "nimi", "maxrevenge", "leadoxide",
+			"koolkat", "drifter", "policecops", "mustang", "king", "audir8", "masheen", "radicalone", "drmonster" };
+
+	final String track_models[] = { "road", "froad", "twister2", "twister1", "turn", "offroad", "bumproad", "offturn",
+			"nroad", "nturn", "roblend", "noblend", "rnblend", "roadend", "offroadend", "hpground", "ramp30",
+			"cramp35", "dramp15", "dhilo15", "slide10", "takeoff", "sramp22", "offbump", "offramp", "sofframp",
+			"halfpipe", "spikes", "rail", "thewall", "checkpoint", "fixpoint", "offcheckpoint", "sideoff",
+			"bsideoff", "uprise", "riseroad", "sroad", "soffroad" };
+
+	final String extra_models[] = {  };
