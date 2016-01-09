@@ -97,3 +97,18 @@ You might have noticed there's no String array, that's because they have been mo
 			"bsideoff", "uprise", "riseroad", "sroad", "soffroad" };
 
 	final String extra_models[] = {  };
+
+Wow, a separate array just for extra models. Genius! And the greatest thing is you don't need to increment _any_ arrays, all that is done automatically.
+
+    ContO aconto[] = new ContO[car_models.length + track_models.length + extra_models.length]; // be sure all your arrays get in here
+
+All you have to do is
+- Add a model into the extra_models array
+- Profit
+
+And if that isn't enough, because this new system give you the ability to jostle around models and for the most part, not get burned, I added in a new method called getModel() that returns a model ID (or position in the ContO array) from a model NAME. Everything prints on startup as well, so you can easily see if your model is working.
+
+    contos: 0 / name: 2000tornados.rad
+    ...
+    contos: 54 / name: soffroad.rad
+    55
