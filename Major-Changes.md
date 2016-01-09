@@ -15,3 +15,18 @@ Well, let's look at some code, shall we?
 
 Well, there's all the models...but where is, for instance, a dirt road piece? You have to look for it, or, try to remember the model ID (it's position in the as[] array). A bit of a bother either way. Let's keep going.
 
+    URL url = new URL(getCodeBase(), "data/models.radq");
+            ...
+            for(; zipentry != null; zipentry = zipinputstream.getNextEntry())
+            {
+                ...
+                do
+                    if(zipentry.getName().startsWith(as[j]))
+                        i = j;
+                while(++j < 55);
+                ...
+                aconto[i] = new ContO(abyte0, medium, trackers);
+                ...
+            }
+
+I guess it's straightforward, right? Oh, just remember to increment that '55' there, else things will fuck up.
