@@ -30,3 +30,56 @@ Well, there's all the models...but where is, for instance, a dirt road piece? Yo
             }
 
 I guess it's straightforward, right? Oh, just remember to increment that '55' there, else things will fuck up.
+
+    ContO aconto[] = new ContO[55];
+
+Don't forget about incrementing that one either.
+
+So, what? If I wrote this well enough, I've convinced you that the current model loading system is spotty at best. What have I done to fix it? Well, here's the loadbase() in UNFM2..
+
+    private void loadbase(final ContO conto[], Medium medium, Trackers trackers, xtGraphics xtgraphics) {			
+		xtgraphics.dnload += 6;
+		try {
+			ZipInputStream zipinputstream;
+			final File file = new File(new StringBuilder().append("").append("data/models.radq").toString());
+			zipinputstream = new ZipInputStream(new FileInputStream(file));
+			ZipEntry zipentry = zipinputstream.getNextEntry();
+			for (; zipentry != null; zipentry = zipinputstream.getNextEntry()) {
+				int models_count = 0;
+				final int car_count = car_models.length;
+				final int track_count = track_models.length;
+				//final int extra_count = extra_models.length;
+
+				for (int car = 0; car < car_models.length; car++)
+					if (zipentry.getName().startsWith(car_models[car]))
+						models_count = car;
+
+				for (int track = 0; track < track_models.length; track++)
+					if (zipentry.getName().startsWith(track_models[track]))
+						models_count = track + car_count;
+
+				for (int extra = 0; extra < extra_models.length; extra++)
+					if (zipentry.getName().startsWith(extra_models[extra]))
+						models_count = extra + track_count + car_count;
+
+				int entire_size = (int) zipentry.getSize();
+				final byte[] model_data = new byte[entire_size];
+
+				int unknown_1 = 0;
+				int unknown_2;
+				for (; entire_size > 0; entire_size -= unknown_2) {
+					unknown_2 = zipinputstream.read(model_data, unknown_1, entire_size);
+					unknown_1 += unknown_2;
+				}
+				System.out.println("contos: " + models_count + " / name: " + zipentry.getName());
+				conto[models_count] = new ContO(model_data, medium, trackers);
+
+				xtgraphics.dnload++;
+			}
+			System.out.println((car_models.length+track_models.length+extra_models.length)); ///be sure to add your added arrays here
+			zipinputstream.close();
+		} catch (Exception exception) {
+			System.out.println("Error Reading Models: " + exception);
+		}
+		System.gc();
+	}
