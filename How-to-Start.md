@@ -16,3 +16,14 @@ A simple IDE for simple people. Good for starting out. Everything is pretty self
 Badasses need a badass IDE, and you'll get that here. Once you get in the right mindset, and have unlimited access to the troubleshooter called "google", you'll be editing like no one before.
 
 In conclusion, don't go with Eclipse just because it makes you hard, go with the right one for your skill level. Otherwise you'll be lost.
+
+##_"How do I start LEARNING UNFM2?"_
+
+Check out the Javadocs! 
+
++ BlueJ
+There's no way to view Javadocs in BlueJ, so you ned to view it in a web browser. You can access them by opening the *Javadocs.html* file in the main directory.
+
++ Eclipse
+Go to *Window > Show View > Javadoc*
+Eclipse 
