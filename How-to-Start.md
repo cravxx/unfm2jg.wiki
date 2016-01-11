@@ -26,4 +26,3 @@ There's no way to view Javadocs in BlueJ, so you ned to view it in a web browser
 
 + Eclipse
 Go to *Window > Show View > Javadoc*
-Eclipse 
