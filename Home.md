@@ -1,5 +1,10 @@
 Welcome to the unfm2jg wiki!
 
+## BRANCH BREAKDOWN
+- __master__ the most basic and stable(?) release
+- __extras__ more fluff, more prototypes
+- __nightly__ this will be a testing ground
+
 [How to Start](https://github.com/HulaSamsquanch/unfm2jg/wiki/How-to-Start)
 
 [Major Changes](https://github.com/HulaSamsquanch/unfm2jg/wiki/Major-Changes)
