@@ -1,9 +1,9 @@
 Welcome to the unfm2jg wiki!
 
 ## BRANCH BREAKDOWN
-- __master__ the most basic and stable(?) release
+- __stable__ the most basic and stable(?) release
 - __extras__ more fluff, more prototypes
-- __nightly__ this will be a testing ground
+- __development__ this will be a testing ground
 
 Javadocs will be included for the master branch, the rest will be inline.
 
