@@ -40,7 +40,7 @@ Agressed actually just affects turns - when it's false, the AI cars stop holding
 
 **revstart** - How long the AI reverses for after the start of a race.
 
-**f** - This one will probably have a different name depending on what NFM files you have, since it's a local variable. Affects many things. One of its behaviors is the threshold for the AI to cut corners - the larger it is, the higher the chance of the AI cutting corners. Another one of its behaviors is a multiplier for **upwait **and **actwait**.
+**f** - This one will probably have a different name depending on what NFM files you have, since it's a local variable. Affects many things. One of its behaviors is the threshold for the AI to cut corners - the larger it is, the higher the chance of the AI cutting corners. Another one of its behaviors is a multiplier for **upwait** and **actwait**.
 
 **wtx** - The X coordinate of a camp out location. This changes based on how far the player is into the race.
 
