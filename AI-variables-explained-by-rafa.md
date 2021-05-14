@@ -107,6 +107,7 @@ rd.drawString("" + madness.pcleared + "", 200, 200);
 ```
 
 Using that code will display what "pcleared" is after every checkpoint. "madness.pcleared" in control is VERY versatile. You can use it to tell the AI to do certain things while they're racing. The possibilities are endless Razz.
+***
 
 **trfix explained by Ten Graves**
 
@@ -175,6 +176,8 @@ Now, what if trfix is 3? When the car gets close to the fixing hoop, trfix becom
 So what use does it have? Well, there's actually some code that tells the AI how to stunt when trfix is 3! This is the reason why the cars ALWAYS do forward loops when approaching the fix on Ghosts and Magic.
 
 We can hack this quite easily. Check out the next spoiler to see how we can edit the AI's stunting.
+
+***
 
 **changing how the cars stunt, explained by Ten Graves**
 
