@@ -5,5 +5,5 @@
 ***
 
 * [Tutorials](https://github.com/cravxx/unfm2jg/wiki/Tutorials)
-    + [Complete guide of Control variables](https://github.com/cravxx/unfm2jg/wiki/Complete-guide-of-Control-variables---Ten-Graves)
-    + [AI Improvements](https://github.com/cravxx/unfm2jg/wiki/AI-Improvements---Ten-Graves)
+    + [Complete guide of Control variables](https://github.com/cravxx/unfm2jg/wiki/Complete-guide-of-Control-variables-by-Ten-Graves)
+    + [AI Improvements](https://github.com/cravxx/unfm2jg/wiki/AI-Improvements-by-Ten-Graves)
