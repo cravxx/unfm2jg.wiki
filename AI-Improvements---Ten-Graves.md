@@ -59,29 +59,36 @@ First, find this if statement:
 
 
 ```java
-if (checkpoints.clearmadness.im] - checkpoints.clear0] >= 2 && py(conto.x / 100, checkpoints.opx0] / 100, conto.z / 100, checkpoints.opz0] / 100)<1000 + avoidnlev) {
-	int j4 = conto.xz;
-	if (zyinv) {
-		j4 += 180;
-	}
-	for (; j4<0; j4 += 360) {}
-	for (; j4 > 180; j4 -= 360) {}
-	char c3 = ' ';
-	if (checkpoints.opx0] - conto.x >= 0) {
-	c3 = '´';
-}
-int k7;
-for (k7 = (int)((double)(90 + c3) + Math.atan((double)(checkpoints.opz0] - conto.z) / (double)(checkpoints.opx0] - conto.x)) / 0.017453292519943295 D);
-k7<0;
-k7 += 360) {}
-for (; k7 > 180; k7 -= 360) {}
-int j8 = Math.abs(j4 - k7);
-if (j8 > 180) {
-	j8 = Math.abs(j8 - 360);
-}
-if (j8<90) {
-	wall = 0;
-}
+if (checkpoints.clear[madness.im] - checkpoints.clear[0] >= 2
+        && Utility.py(conto.x / 100, checkpoints.opx[0] / 100, conto.z / 100,
+        checkpoints.opz[0] / 100) < 1000 + avoidnlev) {
+    int j4 = conto.xz;
+    if (zyinv) {
+        j4 += 180;
+    }
+    for (; j4 < 0; j4 += 360) {
+    }
+    for (; j4 > 180; j4 -= 360) {
+    }
+    char c3 = '\0';
+    if (checkpoints.opx[0] - conto.x >= 0) {
+        c3 = '\264';
+    }
+    int k7;
+    for (k7 = (int) (90 + c3 + Math
+            .atan((double) (checkpoints.opz[0] - conto.z)
+                    / (double) (checkpoints.opx[0] - conto.x))
+            / 0.017453292519943295D); k7 < 0; k7 += 360) {
+    }
+    for (; k7 > 180; k7 -= 360) {
+    }
+    int j8 = Math.abs(j4 - k7);
+    if (j8 > 180) {
+        j8 = Math.abs(j8 - 360);
+    }
+    if (j8 < 90) {
+        wall = 0;
+    }
 }
 ```
 
