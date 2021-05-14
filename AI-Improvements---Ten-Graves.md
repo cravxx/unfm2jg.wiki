@@ -120,7 +120,7 @@ Very useful and also very simple. Find this bit of code in Control:
 
 
 ```java
-float f2 = (float)((checkpoints.posmadness.im] + 1) * (5 - checkpoints.posi4])) / f1;
+float f2 = (checkpoints.pos[madness.im] + 1) * (5 - checkpoints.pos[i4]) / f1;
 ```
 
 
