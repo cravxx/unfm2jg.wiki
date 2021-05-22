@@ -4,6 +4,8 @@
 
 [AI Improvements](https://github.com/cravxx/unfm2jg/wiki/AI-Improvements-by-Ten-Graves)
 
+[Unlimited stage size hack](https://github.com/cravxx/unfm2jg/wiki/Unlimited-stage-size-hack-by-Ten-Graves)
+
 ***
 
 [Stage select fix](https://gist.github.com/cravxx/886b09d75af56de978cee48cfe0880a9)
