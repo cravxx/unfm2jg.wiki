@@ -938,4 +938,5 @@ After that, compile everything and it should work. Enjoy!
 **NOTE:** If you're planning to add a lot of cars, you may need to hack the stage limit as well (each car counts as a piece). Go here for the tutorial on that:
 
 https://aimgames.forummotion.com/t3223-unlimited-stage-size-hack-nfm-2
+
 https://github.com/cravxx/unfm2jg/wiki/Unlimited-stage-size-hack-by-Ten-Graves
