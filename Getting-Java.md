@@ -13,3 +13,7 @@ Here are several premade links for commonly used Java versions:
 [1.8.0.291 - Linux x64](https://javadl.oracle.com/webapps/download/GetFile/1.8.0_291-b10/d7fc238d0cbf4b0dac67be84580cfb4b/linux-i586/jdk-8u291-linux-x64.tar.gz)
 
 [1.8.0.291 - Windows x64](https://javadl.oracle.com/webapps/download/GetFile/1.8.0_291-b10/d7fc238d0cbf4b0dac67be84580cfb4b/windows-i586/jdk-8u291-windows-x64.exe)
+
+If you are comfortable with IDEs and debugging, you may appreciate a DCE patched JDK. This will allow you to reload java files during game runtime. The version of DCE you will want for NFM patches an existing Java 8u181 install, so make sure you have that already. Preferably a second install, to keep things clean, but that's not required.
+
+Find it here: http://dcevm.github.io/
