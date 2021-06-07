@@ -17,3 +17,5 @@ Here are several premade links for commonly used Java versions:
 If you are comfortable with IDEs and debugging, you may appreciate a DCE patched JDK. This will allow you to reload java files during game runtime. The version of DCE you will want for NFM patches an existing Java 8u181 install, so make sure you have that already. Preferably a second install, to keep things clean, but that's not required.
 
 Find it here: http://dcevm.github.io/
+
+Download the Java 8 update 181 binary and follow the instructions under **Usage**
