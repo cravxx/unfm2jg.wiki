@@ -1,0 +1,11 @@
+Oracle recently locked down their downloads because they are a **[REDACTED]** company.
+
+Fortunately you don't have to use an account:
+
+https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
+
+Here are several premade links for commonly used Java versions:
+
+[1.8.0_181 - Linux x64](https://javadl.oracle.com/webapps/download/GetFile/1.8.0_181-b13/96a7b8442fe848ef90c96a2fad6ed6d1/linux-i586/jdk-8u181-linux-x64.tar.gz)
+
+[1.8.0_181 - Windows x64](https://javadl.oracle.com/webapps/download/GetFile/1.8.0_181-b13/96a7b8442fe848ef90c96a2fad6ed6d1/windows-i586/jdk-8u181-windows-x64.exe)
