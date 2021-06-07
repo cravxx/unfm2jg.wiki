@@ -1,4 +1,5 @@
 * [Home](https://github.com/cravxx/unfm2jg/wiki)
+* [Getting Java](https://github.com/cravxx/unfm2jg/wiki/Getting-Java)
 * [How to Start](https://github.com/cravxx/unfm2jg/wiki/How-to-Start)
 * [Major Changes](https://github.com/cravxx/unfm2jg/wiki/Major-Changes)
 
