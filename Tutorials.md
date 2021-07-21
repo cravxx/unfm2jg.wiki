@@ -10,6 +10,8 @@
 
 [More cars per game](https://github.com/cravxx/unfm2jg/wiki/More-cars-per-game-TUTORIAL-by-Ten-Graves)
 
+[How to add more stages and cars](https://github.com/cravxx/unfm2jg/wiki/How-to-add-more-stages-and-cars-by-Ten-Graves)
+
 ### Gists
 
 [Stage select fix](https://gist.github.com/cravxx/886b09d75af56de978cee48cfe0880a9)
