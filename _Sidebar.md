@@ -11,3 +11,4 @@
     + [AI Improvements](https://github.com/cravxx/unfm2jg/wiki/AI-Improvements-by-Ten-Graves)
     + [Unlimited stage size](https://github.com/cravxx/unfm2jg/wiki/Unlimited-stage-size-hack-by-Ten-Graves)
     + [More cars per game](https://github.com/cravxx/unfm2jg/wiki/More-cars-per-game-TUTORIAL-by-Ten-Graves)
+    + [How to add more stages and cars](https://github.com/cravxx/unfm2jg/wiki/How-to-add-more-stages-and-cars-by-Ten-Graves)
